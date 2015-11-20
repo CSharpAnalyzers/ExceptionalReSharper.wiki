@@ -1,5 +1,3 @@
-# Guide
-
 ## Settings
 
 Open the menu **ReSharper / Options... / Exceptional** to configure the extension.
