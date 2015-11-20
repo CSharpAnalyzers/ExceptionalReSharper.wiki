@@ -7,7 +7,7 @@ Open the menu **ReSharper / Options... / Exceptional** to configure the extensio
 Exceptions which are not required to be documented or caught. These occurrences are highlighted as R# hint.
 
 - One exception per line
-- Pattern: *FullExceptionName,Condition*
+- Pattern: `FullExceptionName,Condition`
 	- Conditions
 		- Always: Always optional
 		- InvocationOnly: Optional when thrown from called method or property
@@ -31,7 +31,7 @@ Default:
 Exceptions which are optional and thrown from a given method or property. These occurrences are highlighted as R# hint.
 
 - One exception per line
-- Pattern: *FullMethodOrPropertyName,FullExceptionName*
+- Pattern: `FullMethodOrPropertyName,FullExceptionName`
 
 Default: 
 
